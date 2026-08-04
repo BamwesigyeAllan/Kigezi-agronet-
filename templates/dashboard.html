@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard | Kigezi Agronet{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Request dashboard</span>
+      <h1>Manage incoming service requests and monitor progress.</h1>
+      <p>Review submitted requests and update statuses to keep support organized.</p>
+    </div>
+    <div class="panel">
+      <h3>Request inbox</h3>
+      <p>All submitted requests appear below for review and response.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="panel">
+      <table class="request-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Service</th>
+            <th>Message</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for request in requests %}
+          <tr>
+            <td>{{ request.id }}</td>
+            <td>{{ request.name }}</td>
+            <td>{{ request.email }}</td>
+            <td>{{ request.service }}</td>
+            <td>{{ request.message }}</td>
+            <td><span class="status-chip">{{ request.status }}</span></td>
+            <td>
+              <button class="btn btn-secondary" onclick="updateRequestStatus({{ request.id }}, 'In Progress')">In Progress</button>
+              <button class="btn btn-primary" onclick="updateRequestStatus({{ request.id }}, 'Completed')">Complete</button>
+            </td>
+          </tr>
+          {% else %}
+          <tr>
+            <td colspan="7">No requests have been submitted yet.</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+{% endblock %}

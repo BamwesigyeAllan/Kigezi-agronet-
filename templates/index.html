@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | Kigezi Agronet{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Digital agriculture for Kigezi</span>
+      <h1>Connecting farmers to better markets, weather insight, and reliable logistics.</h1>
+      <p class="lead">Kigezi Agronet is a platform designed to improve market access and extension services for smallholder farmers in the Kigezi sub-region of South Western Uganda.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ url_for('market') }}">Market service</a>
+        <a class="btn btn-secondary" href="{{ url_for('contact') }}">Contact us</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <ul>
+        <li><span class="icon">✓</span><div><strong>Market information</strong><br>Access current pricing and buyer opportunities.</div></li>
+        <li><span class="icon">☁</span><div><strong>Weather updates</strong><br>Stay informed about rainfall and temperature changes.</div></li>
+        <li><span class="icon">🚚</span><div><strong>Logistics support</strong><br>Coordinate transport and product delivery.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Services</span>
+      <h2>How we support farmers</h2>
+      <p>Use tailored services for markets, weather, logistics, and agricultural extension support.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>Market access</h3>
+        <p>Find buyers, compare prices, and make informed sales decisions.</p>
+        <a class="badge" href="{{ url_for('market') }}">View market</a>
+      </article>
+      <article class="card">
+        <h3>Weather updates</h3>
+        <p>Receive actionable weather insight for farm planning and protection.</p>
+        <a class="badge" href="{{ url_for('weather') }}">View weather</a>
+      </article>
+      <article class="card">
+        <h3>Logistics coordination</h3>
+        <p>Arrange pickup, transport and delivery for farm produce.</p>
+        <a class="badge" href="{{ url_for('logistics') }}">View logistics</a>
+      </article>
+    </div>
+    <div class="grid" style="margin-top: 1rem;">
+      <article class="card">
+        <h3>Extension services</h3>
+        <p>Get best-practice advisory support for crops and soil management.</p>
+        <a class="badge" href="{{ url_for('extension') }}">View extension</a>
+      </article>
+      <article class="card">
+        <h3>Contact support</h3>
+        <p>Submit a request for assistance with any service.</p>
+        <a class="badge" href="{{ url_for('contact') }}">Contact us</a>
+      </article>
+      <article class="card">
+        <h3>Dashboard overview</h3>
+        <p>Track incoming requests and view system activity.</p>
+        <a class="badge" href="{{ url_for('dashboard') }}">Open dashboard</a>
+      </article>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %}Market Access | Kigezi Agronet{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Market access</span>
+      <h1>See buyer demand and current prices clearly.</h1>
+      <p>Farmers can review market signals, compare commodity prices, and connect with buyers from the region.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ url_for('contact') }}">Request market help</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <ul>
+        <li><span class="icon">₵</span><div><strong>Price tracking</strong><br>Daily updates for key crops.</div></li>
+        <li><span class="icon">📈</span><div><strong>Demand alerts</strong><br>Information about buyer needs.</div></li>
+        <li><span class="icon">🤝</span><div><strong>Buyer connections</strong><br>Match farmers to traders.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Local commodity prices</h2>
+    </div>
+    <div class="list">
+      <div class="list-item"><span>Irish potatoes</span><strong>UGX 1,300/kg</strong></div>
+      <div class="list-item"><span>Beans</span><strong>UGX 2,400/kg</strong></div>
+      <div class="list-item"><span>Maize</span><strong>UGX 900/kg</strong></div>
+      <div class="list-item"><span>Tomatoes</span><strong>UGX 1,100/kg</strong></div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}Extension Support | Kigezi Agronet{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Extension services</span>
+      <h1>Get practical advice for better farming decisions.</h1>
+      <p>Access guidance on crops, soil, pest management, and more from agricultural extension resources.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ url_for('contact') }}">Request advice</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <ul>
+        <li><span class="icon">🌱</span><div><strong>Crop guidance</strong><br>Support for planting and care.</div></li>
+        <li><span class="icon">🧪</span><div><strong>Pest control</strong><br>Advice for managing crop threats.</div></li>
+        <li><span class="icon">📚</span><div><strong>Practical notes</strong><br>Access useful farming tips.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container grid">
+    <article class="card">
+      <h3>Crop planning</h3>
+      <p>Improve season planning with advisory support.</p>
+    </article>
+    <article class="card">
+      <h3>Crop health</h3>
+      <p>Receive recommendations for disease and pest management.</p>
+    </article>
+    <article class="card">
+      <h3>Productivity tips</h3>
+      <p>Use best-practice methods for higher yields.</p>
+    </article>
+  </div>
+</section>
+{% endblock %}

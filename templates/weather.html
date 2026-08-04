@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}Weather Updates | Kigezi Agronet{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Weather updates</span>
+      <h1>Plan farm tasks with timely weather information.</h1>
+      <p>Receive local weather conditions and forecasts that help protect crops and optimize field work.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ url_for('contact') }}">Subscribe</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <ul>
+        <li><span class="icon">🌦</span><div><strong>Rain outlook</strong><br>Know when rainfall is expected.</div></li>
+        <li><span class="icon">🌡</span><div><strong>Temperature alerts</strong><br>Plan around heat and cold.</div></li>
+        <li><span class="icon">⚠</span><div><strong>Severe conditions</strong><br>Be ready for risky weather.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container grid">
+    <article class="card">
+      <h3>Today</h3>
+      <p>Light rain expected in the morning and mild temperatures through the afternoon.</p>
+    </article>
+    <article class="card">
+      <h3>Tomorrow</h3>
+      <p>Cloudy with a slight chance of showers and stable conditions.</p>
+    </article>
+    <article class="card">
+      <h3>This week</h3>
+      <p>Moderate weather offers a good window for planting and harvest preparation.</p>
+    </article>
+  </div>
+</section>
+{% endblock %}

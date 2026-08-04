@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact | Kigezi Agronet{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Contact support</span>
+      <h1>Reach out for market, weather, logistics, or extension services.</h1>
+      <p>Send your request and our team will respond with service help and guidance.</p>
+    </div>
+    <div class="form-card">
+      <h3>Contact form</h3>
+      <form action="{{ url_for('requests_api') }}" method="post">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Email address" required />
+        <select name="service" required>
+          <option value="Market support">Market support</option>
+          <option value="Weather updates">Weather updates</option>
+          <option value="Logistics support">Logistics support</option>
+          <option value="Extension assistance">Extension assistance</option>
+        </select>
+        <textarea name="message" placeholder="How can we help you?" required></textarea>
+        <button class="btn btn-primary" type="submit">Send request</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

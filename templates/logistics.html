@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block title %}Logistics Support | Kigezi Agronet{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Logistics support</span>
+      <h1>Move produce from farm to market efficiently.</h1>
+      <p>Arrange transport, storage, and delivery planning that reduces delays and spoilage.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ url_for('contact') }}">Book logistics</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <ul>
+        <li><span class="icon">🚚</span><div><strong>Transport planning</strong><br>Coordinate pickups and routes.</div></li>
+        <li><span class="icon">📦</span><div><strong>Storage links</strong><br>Find places to store produce safely.</div></li>
+        <li><span class="icon">🧭</span><div><strong>Delivery tracking</strong><br>Monitor movement from farm to buyer.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container grid">
+    <article class="card">
+      <h3>Pickup coordination</h3>
+      <p>Save time by grouping collections and scheduling transport.</p>
+    </article>
+    <article class="card">
+      <h3>Vehicle matching</h3>
+      <p>Match capacity to crop volume and distance.</p>
+    </article>
+    <article class="card">
+      <h3>Supply chain visibility</h3>
+      <p>Track the flow of goods from field to market.
+      </p>
+    </article>
+  </div>
+</section>
+{% endblock %}

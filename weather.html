@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Updates | Kigezi Agronet</title>
+    <meta name="description" content="Access weather alerts and climate guidance for farming decisions in Kigezi." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <a class="brand" href="index.html">Kigezi Agronet</a>
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="market.html">Market</a>
+            <a href="weather.html" class="active">Weather</a>
+            <a href="logistics.html">Logistics</a>
+            <a href="extension.html">Extension</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Weather updates</span>
+            <h1>Plan farming activities with timely weather insight.</h1>
+            <p>Stay informed on rainfall, temperature shifts, and other conditions that affect planting, spraying, and harvesting.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="contact.html">Subscribe for updates</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <ul>
+              <li><span class="icon">🌦</span><div><strong>Rainfall outlook</strong><br />See expected precipitation patterns.</div></li>
+              <li><span class="icon">🌡</span><div><strong>Temperature alerts</strong><br />Prepare for heat or cold stress.</div></li>
+              <li><span class="icon">⚠</span><div><strong>Severe weather warnings</strong><br />Receive guidance for risky conditions.</div></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container grid">
+          <article class="card">
+            <h3>Today</h3>
+            <p>Light rain expected in the morning with mild temperatures.</p>
+          </article>
+          <article class="card">
+            <h3>Tomorrow</h3>
+            <p>Cloudy conditions with a low chance of showers.</p>
+          </article>
+          <article class="card">
+            <h3>This week</h3>
+            <p>Moderate temperatures and a generally favorable window for fieldwork.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© <span id="year"></span> Kigezi Agronet. Weather support for resilient farms.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
